@@ -7,7 +7,12 @@ public class Main {
         System.out.println("Join us to learn Java");
     }
 
-    public static int sub (int a, int b){
+
+    public static int sub (int a, int b) {
         return a - b;
+    }
+    public static int add(int a, int b) {
+        return a+b;
+
     }
 }
